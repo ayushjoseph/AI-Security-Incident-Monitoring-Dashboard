@@ -28,3 +28,4 @@ venv/
 ai-service/data/windows_4625.json
 ai-service/data/windows_4625_normalized.json
 ai-service/data/brute_force_alerts.json
+ai-service/data/enriched_alerts.json

@@ -1,0 +1,77 @@
+[
+  {
+    "event_id": "4625",
+    "event_record_id": 900001,
+    "timestamp_utc": "2026-11-28T00:00:00Z",
+    "account": {
+      "target_user": "SOC-LabUser"
+    },
+    "network": {
+      "source_ip": "192.168.1.50"
+    },
+    "validation": {
+      "status": "valid",
+      "warnings": []
+    }
+  },
+  {
+    "event_id": "4625",
+    "event_record_id": 900002,
+    "timestamp_utc": "2026-11-28T00:01:00Z",
+    "account": {
+      "target_user": "SOC-LabUser"
+    },
+    "network": {
+      "source_ip": "192.168.1.50"
+    },
+    "validation": {
+      "status": "valid",
+      "warnings": []
+    }
+  },
+  {
+    "event_id": "4625",
+    "event_record_id": 900003,
+    "timestamp_utc": "2026-11-28T00:02:00Z",
+    "account": {
+      "target_user": "SOC-LabUser"
+    },
+    "network": {
+      "source_ip": "192.168.1.50"
+    },
+    "validation": {
+      "status": "valid",
+      "warnings": []
+    }
+  },
+  {
+    "event_id": "4625",
+    "event_record_id": 900004,
+    "timestamp_utc": "2026-11-28T00:03:00Z",
+    "account": {
+      "target_user": "SOC-LabUser"
+    },
+    "network": {
+      "source_ip": "192.168.1.50"
+    },
+    "validation": {
+      "status": "valid",
+      "warnings": []
+    }
+  },
+  {
+    "event_id": "4625",
+    "event_record_id": 900005,
+    "timestamp_utc": "2026-11-28T00:04:00Z",
+    "account": {
+      "target_user": "SOC-LabUser"
+    },
+    "network": {
+      "source_ip": "192.168.1.50"
+    },
+    "validation": {
+      "status": "valid",
+      "warnings": []
+    }
+  }
+]
